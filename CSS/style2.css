@@ -1,0 +1,19 @@
+body{
+    background-color: antiquewhite;
+}
+h1{
+    background-color: blue;
+    color: yellow;
+}
+p{
+    columns: 2;
+    color: rgb(158, 149, 149);
+    background-color: black;
+    text-align: justify;
+    font-size: 20px;
+    font-family: sans-serif;
+}
+#btngroup{
+display: flex;
+justify-content: center;
+}
